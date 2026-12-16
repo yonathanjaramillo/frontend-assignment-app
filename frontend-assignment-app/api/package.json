@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.1"},"description":"Backend API for the User Mobile Device Behavior front-end assignment","license":"ISC","main":"server.js","name":"api","scripts":{"api":"node server.js","start":"node server.js"},"type":"commonjs","version":"1.0.0"}
